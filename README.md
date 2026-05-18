@@ -58,7 +58,6 @@
 
 # 📌 Current Focus
 
-- 🔥 Solving DSA problems daily
 - 📊 Building Data Analytics projects
 - 🤖 Learning Machine Learning concepts
 - 🚀 Preparing for placement opportunities
@@ -68,13 +67,15 @@
 # 📂 Featured Projects
 
 ## 📊 Data Analytics Projects
-- Banking Transaction Analysis
-- Sales Dashboard Analysis
-- Data Visualization using Matplotlib
+- Education Industry Dashboard
+- Sales Performance Dashboard
+- Customer Churn Analysis
 
 ## 🤖 Machine Learning Projects
 - Financial Earnings Call Assistant
-- ML Prediction Models
+- IPL Prediction System
+- Movie Recommender System
+- Customer Churn Prediction
 - NLP & RAG Based Applications
 
 ---
