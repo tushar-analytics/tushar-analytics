@@ -2,7 +2,7 @@
 <h3 align="center">Aspiring Data Analyst | ML Enthusiast | Software Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;Machine+Learning+Enthusiast;Data+Analytics+Learner;DSA+Practitioner;Future+Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;ML+Engineer;Data+Analyst+Learner;Software+Engineer" alt="Typing SVG" />
 </p>
 
 ---
@@ -28,7 +28,7 @@
 ## 👨‍💻 Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,js,mysql,cpp" />
 </p>
 
 ---
@@ -65,24 +65,6 @@
 
 ---
 
-# 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tushar-analytics&show_icons=true&theme=tokyonight" height="180em"/>
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tushar-analytics&layout=compact&theme=tokyonight" height="180em"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tushar-analytics&theme=tokyonight"/>
-</p>
-
----
-
 # 📂 Featured Projects
 
 ## 📊 Data Analytics Projects
@@ -100,37 +82,13 @@
 # 🏆 Coding Profiles
 
 <p align="left">
-  <a href="https://leetcode.com/">
+  <a href="https://leetcode.com/u/chaudharytushar017/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black"/>
   </a>
 
-  <a href="https://www.hackerrank.com/">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white"/>
+  <a href="https://www.kaggle.com/tusharchaudhary0">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white"/>
   </a>
-
-  <a href="https://www.codechef.com/">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-</p>
-
----
-
-# 📫 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
