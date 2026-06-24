@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tushar Chaudhary</h1>
-<h3 align="center">Aspiring Data Analyst | ML Enthusiast | Software Developer</h3>
+<h3 align="center">Data Analyst | ML Enthusiast | Software Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Developer;ML+Engineer;Data+Analyst+Learner;Software+Engineer" alt="Typing SVG" />
