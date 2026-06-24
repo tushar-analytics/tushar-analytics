@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-- 🎓 B.Tech Student passionate about technology and problem solving  
+- 🎓 Computer Science Graduate passionate about technology and problem solving  
 - 💻 Interested in **Data Analytics, Machine Learning, and Software Development**
 - 📚 Currently improving my skills in:
   - Data Structures & Algorithms
@@ -51,7 +51,7 @@
 ## 🧰 Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
 ---
